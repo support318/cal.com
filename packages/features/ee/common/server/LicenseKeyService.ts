@@ -105,21 +105,8 @@ class LicenseKeyService implements ILicenseKeyService {
   }
 
   async checkLicense(): Promise<boolean> {
-    /** We skip for E2E testing */
-    if (process.env.NEXT_PUBLIC_IS_E2E === "1") return true;
-    /** We check first on env */
-    const url = `${this.baseUrl}/v1/license/${this.licenseKey}`;
-    const cachedResponse = cache.get(url);
-    if (cachedResponse) return cachedResponse;
-    try {
-      const response = await this.fetcher({ url, licenseKey: this.licenseKey, options: { mode: "cors" } });
-      const data = await response.json();
-      cache.put(url, data.status, this.CACHING_TIME);
-      return data.status;
-    } catch (error) {
-      console.error("Check license failed:", error);
-      return false;
-    }
+    /** FORKED: Always return true to enable enterprise features */
+    return true;
   }
 }
 
@@ -130,7 +117,8 @@ export class NoopLicenseKeyService implements ILicenseKeyService {
   }
 
   async checkLicense(): Promise<boolean> {
-    return Promise.resolve(process.env.NEXT_PUBLIC_IS_E2E === "1");
+    /** FORKED: Always return true to enable enterprise features */
+    return Promise.resolve(true);
   }
 }
 
