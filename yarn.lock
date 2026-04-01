@@ -2530,7 +2530,7 @@ __metadata:
     "@calcom/ui": "workspace:*"
     bcryptjs: ^2.4.3
     dub: ^0.59.1
-    handlebars: ^4.7.7
+    handlebars: ^4.7.9
     jose: ^4.13.1
     lru-cache: ^9.0.3
     next-auth: ^4.22.1
@@ -3475,7 +3475,7 @@ __metadata:
     glob: 10.4.5
     google-auth-library: ^9.15.0
     gray-matter: ^4.0.3
-    handlebars: ^4.7.7
+    handlebars: ^4.7.9
     ical.js: ^1.4.0
     ics: ^2.37.0
     isbot: ^5.1.30
@@ -26734,6 +26734,24 @@ __metadata:
   bin:
     handlebars: bin/handlebars
   checksum: 1e79a43f5e18d15742977cb987923eab3e2a8f44f2d9d340982bcb69e1735ed049226e534d7c1074eaddaf37e4fb4f471a8adb71cddd5bc8cf3f894241df5cee
+  languageName: node
+  linkType: hard
+
+"handlebars@npm:^4.7.9":
+  version: 4.7.9
+  resolution: "handlebars@npm:4.7.9"
+  dependencies:
+    minimist: ^1.2.5
+    neo-async: ^2.6.2
+    source-map: ^0.6.1
+    uglify-js: ^3.1.4
+    wordwrap: ^1.0.0
+  dependenciesMeta:
+    uglify-js:
+      optional: true
+  bin:
+    handlebars: bin/handlebars
+  checksum: ac39070fc1c3c76a654e4b526383eaf1601976eaa474547b263915b4806977f083600e586ca923709baeed7c82a42640bcc9cc04c37a7efd3fb444f49b8347d6
   languageName: node
   linkType: hard
 
