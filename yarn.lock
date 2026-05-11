@@ -2753,7 +2753,7 @@ __metadata:
   resolution: "@calcom/kysely@workspace:packages/kysely"
   dependencies:
     "@types/pg": ^8.10.7
-    kysely: ^0.28.2
+    kysely: ^0.28.17
     pg: ^8.11.3
   languageName: unknown
   linkType: soft
@@ -29982,10 +29982,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"kysely@npm:^0.28.2":
-  version: 0.28.2
-  resolution: "kysely@npm:0.28.2"
-  checksum: 04ff6d8537aff9086c2a8003551a533e1e984a32a3ae65dce229eee828546176c1a0e487892d938ca1bccc5ccf7a8fb6aa36ac2980fce2be3772fd5b349086fe
+"kysely@npm:^0.28.17":
+  version: 0.28.17
+  resolution: "kysely@npm:0.28.17"
+  checksum: 85660b7429b28eaa7142a2ebaaad6f274141a184ba62d2ed2822288bd690e445ce99bc1acf48c12c326ccdb06f2706504d3a48b0593aa2a1dd5e75a44eefccbd
   languageName: node
   linkType: hard
 
