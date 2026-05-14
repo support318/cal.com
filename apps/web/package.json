@@ -143,7 +143,7 @@
     "retell-client-js-sdk": "^2.0.0",
     "retell-sdk": "^4.40.0",
     "rrule": "^2.7.1",
-    "sanitize-html": "^2.10.0",
+    "sanitize-html": "^2.17.4",
     "schema-dts": "^1.1.0",
     "sharp": "0.33.5",
     "short-uuid": "^4.2.0",
